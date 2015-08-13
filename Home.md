@@ -73,7 +73,7 @@ It is mentioned about primary needs in new packaging equipment in case of Pharma
 
  ## Bibliography
 * [1] Philip G. Kuehl, ‘Vision 2015 Focus Group Sessions  Summary Report ‘,October 15-17, 2007, PACK EXPO Las Vegas., Page [2-9],   
-[http://pmmi.files.cms-plus.com/uploads/Downloads/sa26F_@@_Vision2015.pdf](http://pmmi.files.cms-plus.com/uploads/Downloads/sa26F_@@_Vision2015.pdf)
+[[[1]](http://pmmi.files.cms-plus.com/uploads/Downloads/sa26F_@@_Vision2015.pdf](http://pmmi.files.cms-plus.com/uploads/Downloads/sa26F_@@_Vision2015.pdf))
 * [2] Philip G. Kuehl, ‘Vision 2015 Focus Group Sessions  Summary Report ‘,October 15-17, 2007, PACK EXPO Las Vegas., Page [11-12]
 [http://pmmi.files.cms-plus.com/uploads/Downloads/sa26F_@@_Vision2015.pdf](http://pmmi.files.cms-plus.com/uploads/Downloads/sa26F_@@_Vision2015.pdf)
 * [3]Paula Feldma,’Trends in Labelling’, 2012 Page[5-6],
