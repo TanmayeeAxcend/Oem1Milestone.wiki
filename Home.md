@@ -82,3 +82,4 @@ It is mentioned about primary needs in new packaging equipment in case of Pharma
 [http://digital.bnpmedia.com/article/PMMI_Corner/1229668/133678/article.html](http://digital.bnpmedia.com/article/PMMI_Corner/1229668/133678/article.html)
 * [5] Delloite,’Automative Supply Chain: Unlocking Potential Cost Savings in Automative Packaging ’
 * [6] [http://www.pmmi.org/files/Research/ExecutiveSummaries/2012PharmaMedExecSummary.pdf](http://www.pmmi.org/files/Research/ExecutiveSummaries/2012PharmaMedExecSummary.pdf)
+Added to test changes
